@@ -6,6 +6,7 @@ A Three.js simulation of a Cairo neighborhood where the sun follows its real pat
 
 ## Files
 
+- `server.py` – local server (no caching, so edits show on reload)
 - `index.html` – page, HUD, Three.js import map
 - `css/style.css` – styling
 - `js/main.js` – scene, camera, renderer, OrbitControls, render loop
@@ -24,7 +25,7 @@ Three.js r170, loaded from a CDN (internet needed). No installation required.
 ```bash
 git clone https://github.com/OmarKhalafallah/SunPath.git
 cd SunPath
-python3 -m http.server 8000
+python3 server.py
 ```
 
 Open http://localhost:8000 (or use VS Code Live Server). Opening `index.html` directly will not work.
